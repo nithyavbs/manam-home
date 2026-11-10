@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -85,6 +85,7 @@
                 <img src="assets/logo.svg" alt="Manam Elders Home Logo">
                 <span>
                     <h2>Manam Elders Home</h2>
+                    <small class="reg-no">Reg.No: TN00226CBE00610</small>
                 </span>
             </a>
             <button class="mobile-toggle" aria-label="Toggle navigation">
@@ -126,11 +127,10 @@
                 <ul class="feature-list">
                     <li><i class="fas fa-check-circle"></i> 24/7 Professional Nursing Care</li>
                     <li><i class="fas fa-check-circle"></i> Home-Cooked Nutritious Meals</li>
-                    <li><i class="fas fa-check-circle"></i> Social & Recreational Activities</li>
+                    <li><i class="fas fa-check-circle"></i> Social &amp; Recreational Activities</li>
                 </ul>
             </div>
             <div class="about-image">
-                <!-- Image will be placed here -->
                 <div class="img-placeholder">
                     <img src="assets/elders_home_image.svg"
                         alt="Manam Elders Home - Compassionate Senior Care Facility" />
@@ -182,45 +182,203 @@
         </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section id="gallery" class="section">
+    <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+         GALLERY SECTION  â€“ Upload your images & videos to assets/gallery/
+         â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+    <section id="gallery" class="section gallery-section">
         <div class="container">
             <div class="section-header">
-                <h2>Life at Manam</h2>
-                <p>Glimpses of our vibrant community.</p>
-            </div>
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <div class="gallery-image">
-                        <img src="assets/living_area.svg"
-                            alt="Comfortable and safe living area for seniors at Manam Elders Home" />
-                        <div class="gallery-caption">Living Area</div>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-image">
-                        <img src="assets/dining_area.svg"
-                            alt="Clean and nutritious dining area for seniors at Manam Elders Home" />
-                        <div class="gallery-caption">Dining Area</div>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-image">
-                        <img src="assets/community_area.svg"
-                            alt="Active community and social area for seniors at Manam Elders Home" />
-                        <div class="gallery-caption">Community</div>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-image">
-                        <img src="assets/Nursing_care.svg"
-                            alt="Professional 24/7 nursing care services at Manam Elders Home" />
-                        <div class="gallery-caption">Nursing Care</div>
-                    </div>
-                </div>
+                <p class="section-eyebrow">GALLERY</p>
+                <h2>Life at Manam Elders Home</h2>
+                <p>A warm glimpse of our caring spaces, activities, and residents' daily life.</p>
             </div>
         </div>
+
+        <!-- â”€â”€ 3-D Fan Carousel â”€â”€ -->
+        <div class="gallery-carousel-wrapper">
+            <div class="gallery-track" id="galleryTrack">
+                <!-- â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+                     HOW TO ADD MORE IMAGES / VIDEOS:
+                     1. Copy your files into  assets/gallery/  OR  assets/
+                     2. Duplicate one of the <div class="gallery-slide"> blocks below
+                     3. Change the src="..." to point to your file
+                     4. Update data-caption="â€¦" with a short description
+                     â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+
+                                <!-- Slide 0 - Outdoor Entrance -->
+                <div class="gallery-slide" data-type="image" data-caption="Manam Elders Home - Building">
+                    <img src="assets/outdoor_entrance.PNG"
+                         alt="Outdoor entrance view of Manam Elders Home building, Karamadai"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Our Building</p>
+                    </div>
+                </div>
+
+                <!-- Slide 1 -->
+                <div class="gallery-slide" data-type="image" data-caption="Entrance â€“ Manam Elders Home">
+                    <img src="assets/entrance.jpeg"
+                         alt="Entrance of Manam Elders Home, Karamadai"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Entrance</p>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="gallery-slide" data-type="image" data-caption="Grand Entrance View">
+                    <img src="assets/entrance2.jpeg"
+                         alt="Grand entrance view of Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Grand Entrance</p>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="gallery-slide" data-type="image" data-caption="Our Welcoming Hall">
+                    <img src="assets/hall%203.jpeg"
+                         alt="Welcoming common hall at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Common Hall</p>
+                    </div>
+                </div>
+
+
+
+                <!-- Slide 5 -->
+                <div class="gallery-slide" data-type="image" data-caption="Comfortable Rooms">
+                    <img src="assets/2.jpeg"
+                         alt="Comfortable resident rooms at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Comfortable Rooms</p>
+                    </div>
+                </div>
+
+                <!-- Slide 6 -->
+                <div class="gallery-slide" data-type="image" data-caption="Safe & Bright Interiors">
+                    <img src="assets/3.jpeg"
+                         alt="Bright and safe interiors at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Safe Interiors</p>
+                    </div>
+                </div>
+
+                <!-- Slide 7 -->
+                <div class="gallery-slide" data-type="image" data-caption="Resident Activities">
+                    <img src="assets/4.jpeg"
+                         alt="Resident activities and social life at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Resident Activities</p>
+                    </div>
+                </div>
+
+                <!-- Slide 8 -->
+                <div class="gallery-slide" data-type="image" data-caption="Professional Care">
+                    <img src="assets/5.jpeg"
+                         alt="Professional nursing care at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Professional Care</p>
+                    </div>
+                </div>
+
+
+                <!-- Slide 10 -->
+                <div class="gallery-slide" data-type="image" data-caption="Community Gathering">
+                    <img src="assets/7.jpeg"
+                         alt="Community gathering at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Community Life</p>
+                    </div>
+                </div>
+
+
+
+                <!-- Slide 12 -->
+                <div class="gallery-slide" data-type="image" data-caption="Outdoor Spaces">
+                    <img src="assets/9.jpeg"
+                         alt="Outdoor spaces at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Outdoor Spaces</p>
+                    </div>
+                </div>
+
+                <!-- Slide 13 -->
+                <div class="gallery-slide" data-type="image" data-caption="Warm Companionship">
+                    <img src="assets/10.jpeg"
+                         alt="Warm companionship at Manam Elders Home"
+                         loading="lazy">
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-expand-alt"></i></span>
+                        <p class="slide-caption">Warm Companionship</p>
+                    </div>
+                </div>
+
+
+
+                <!-- â”€â”€ ADD MORE SLIDES HERE â”€â”€
+                     Example â€“ video slide:
+                <div class="gallery-slide" data-type="video" data-caption="A Day at Manam">
+                    <video src="assets/gallery/day-at-manam.mp4" muted loop playsinline preload="metadata"></video>
+                    <div class="slide-overlay">
+                        <span class="slide-icon"><i class="fas fa-play-circle"></i></span>
+                        <p class="slide-caption">A Day at Manam</p>
+                    </div>
+                </div>
+                â”€â”€ END ADD MORE â”€â”€ -->
+
+            </div>
+
+            <!-- Navigation arrows -->
+            <button class="gallery-nav prev" id="galleryPrev" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="gallery-nav next" id="galleryNext" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Dot indicators -->
+            <div class="gallery-dots" id="galleryDots"></div>
+        </div>
+
+        <!-- â”€â”€ Thumbnail strip â”€â”€ -->
+        <div class="container">
+            <div class="gallery-thumbs" id="galleryThumbs"></div>
+        </div>
     </section>
+
+    <!-- â”€â”€ Lightbox overlay â”€â”€ -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav lb-prev" id="lbPrev" aria-label="Previous">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="lightbox-media" id="lightboxMedia"></div>
+        <button class="lightbox-nav lb-next" id="lbNext" aria-label="Next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <p class="lightbox-counter" id="lightboxCounter"></p>
+    </div>
 
     <!-- Contact Section -->
     <section id="contact" class="section bg-dark">
@@ -300,7 +458,58 @@
         <i class="fab fa-whatsapp"></i>
     </a>
 
+    <!-- Background Flute Music -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="assets/flute.mpeg" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-toggle" type="button" aria-label="Play background music" title="Play / Pause music">
+        <i class="fas fa-music"></i>
+    </button>
+    <style>
+        .music-toggle{position:fixed;left:20px;bottom:20px;width:52px;height:52px;border-radius:50%;border:none;
+            background:#1e2a5a;color:#fff;font-size:20px;cursor:pointer;z-index:999;box-shadow:0 4px 12px rgba(0,0,0,.3);}
+        .music-toggle.playing{background:#2e9e5b;animation:musicPulse 1.6s infinite;}
+        @keyframes musicPulse{0%{box-shadow:0 0 0 0 rgba(46,158,91,.5)}100%{box-shadow:0 0 0 14px rgba(46,158,91,0)}}
+    </style>
+    <script>
+        (function () {
+            var audio = document.getElementById('bgMusic');
+            var btn = document.getElementById('musicToggle');
+            audio.volume = 0.4;
+            function update() {
+                var on = !audio.paused;
+                btn.classList.toggle('playing', on);
+                btn.setAttribute('aria-label', on ? 'Pause background music' : 'Play background music');
+            }
+            btn.addEventListener('click', function (e) {
+                e.stopPropagation(); removeListeners();
+                if (audio.paused) { audio.play().catch(function () {}); } else { audio.pause(); }
+                update();
+            });
+            audio.addEventListener('play', update);
+            audio.addEventListener('pause', update);
+
+            // Autoplay on launch; browsers may block it, so fall back to first user interaction
+            var events = ['click', 'touchstart', 'keydown', 'scroll', 'mousemove'];
+            function removeListeners() {
+                events.forEach(function (ev) { document.removeEventListener(ev, startOnInteraction); });
+            }
+            function startOnInteraction() {
+                audio.play().then(removeListeners).catch(function () {});
+            }
+            var attempt = audio.play();
+            if (attempt && attempt.catch) {
+                attempt.catch(function () {
+                    events.forEach(function (ev) {
+                        document.addEventListener(ev, startOnInteraction, { passive: true });
+                    });
+                });
+            }
+        })();
+    </script>
     <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
 </body>
 
 </html>
+
