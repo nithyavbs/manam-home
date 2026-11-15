@@ -85,9 +85,9 @@
                 <img src="assets/logo.svg" alt="Manam Elders Home Logo">
                 <span>
                     <h2>Manam Elders Home</h2>
+                    <small class="reg-no">Reg.No: TN00226CBE00610</small>
                 </span>
-                         
-           </a>
+            </a>
             <button class="mobile-toggle" aria-label="Toggle navigation">
                 <i class="fas fa-bars"></i>
             </button>
@@ -460,7 +460,7 @@
 
     <!-- Background Flute Music -->
     <audio id="bgMusic" loop preload="auto">
-        <source src="assets/flute.mpeg" type="audio/mpeg">
+        <source src="assets/flute.mp3" type="audio/mpeg">
     </audio>
     <button id="musicToggle" class="music-toggle" type="button" aria-label="Play background music" title="Play / Pause music">
         <i class="fas fa-music"></i>
@@ -482,29 +482,12 @@
                 btn.setAttribute('aria-label', on ? 'Pause background music' : 'Play background music');
             }
             btn.addEventListener('click', function (e) {
-                e.stopPropagation(); removeListeners();
+                e.stopPropagation();
                 if (audio.paused) { audio.play().catch(function () {}); } else { audio.pause(); }
                 update();
             });
             audio.addEventListener('play', update);
             audio.addEventListener('pause', update);
-
-            // Autoplay on launch; browsers may block it, so fall back to first user interaction
-            var events = ['click', 'touchstart', 'keydown', 'scroll', 'mousemove'];
-            function removeListeners() {
-                events.forEach(function (ev) { document.removeEventListener(ev, startOnInteraction); });
-            }
-            function startOnInteraction() {
-                audio.play().then(removeListeners).catch(function () {});
-            }
-            var attempt = audio.play();
-            if (attempt && attempt.catch) {
-                attempt.catch(function () {
-                    events.forEach(function (ev) {
-                        document.addEventListener(ev, startOnInteraction, { passive: true });
-                    });
-                });
-            }
         })();
     </script>
     <script src="js/script.js"></script>
@@ -512,3 +495,4 @@
 </body>
 
 </html>
+
